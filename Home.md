@@ -7,6 +7,7 @@ Content-Type:application/json
 Authorization:key=SERVER_KEY
 {
   "to": "/topics/<topic>",
+  "time_to_live": 0, 
   "data": {
     "title": "HackTX",
     "text": "New Notification",
