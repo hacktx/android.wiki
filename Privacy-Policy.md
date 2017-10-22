@@ -1,6 +1,3 @@
-Privacy Policy
-==============
-
 *Revised October 22, 2017.*
 
 This Privacy Policy describes our policies on the collection, use, and disclosure of information about you in connection with your use of the HackTX Android application (the "Application"). When you use the Application, you consent to our collection, use, and disclosure of information about you as described in this Privacy Policy.
